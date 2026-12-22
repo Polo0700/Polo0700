@@ -1,7 +1,7 @@
 ## Building Yartis - My Own voice assistant
 
 I have been working on my projects,
-improving my Rust skills working in
+i am improving my Rust skills working in
 my repositories and my first lib
 
 ### 📊 Stats
@@ -11,4 +11,5 @@ my repositories and my first lib
 ### 🌐 Top Languages
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Polo0700&layout=compact&langs_count=6)
+
 `Rust` · `Python` · `TypeScript`
